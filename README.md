@@ -7,7 +7,7 @@
 
 *Not all those who wander are lost.*
 
-<img src="./assets/Codding.webp" width="420" alt="My coding companion">
+<img src="./assets/Codding.jpg" width="420" alt="My coding companion">
 
 **One does not simply push to production.**
 
