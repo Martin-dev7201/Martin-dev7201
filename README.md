@@ -118,34 +118,66 @@ Every repository is a new adventure.
 
 ---
 
-## 🎸 The Prancing Pony — Music Tavern
 
-When I'm not coding, you'll probably find me
-behind a drum kit or playing my bass.
+## 🎸 The Prancing Pony — The Musical Fellowship
 
-| Instrument | Experience |
-|---|---|
-| 🥁 Drums | 9 years |
-| 🎸 Bass | Learning |
+<div align="center">
 
-### Tavern Playlist
+*"Every adventure deserves a soundtrack."*
 
-- Red Hot Chili Peppers
-- Damocles
-- The Killers
-- Guns N' Roses
-- Linkin Park
-- Queen
-- Green Day
-- Daft Punk
-- Maroon 5
-- Franz Ferdinand
-- Petit Biscuit
-- Rouquine
-- Star-Lord Band
+🥁 **Drummer** · 9 years of experience
 
-*I code with the same energy I put into a drum solo:
-precise, powerful and always in rhythm.*
+🎸 **Bassist** · Apprentice
+
+---
+
+### ⚔️ The Warriors
+*Rock Legends*
+
+[![RHCP](https://img.shields.io/badge/Red_Hot_Chili_Peppers-B91C1C?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Red%20Hot%20Chili%20Peppers)
+[![GNR](https://img.shields.io/badge/Guns_N'_Roses-B91C1C?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Guns%20N%20Roses)
+[![Queen](https://img.shields.io/badge/Queen-B91C1C?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Queen)
+[![Muse](https://img.shields.io/badge/Muse-B91C1C?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Muse)
+
+### 🔥 The Rebels
+*Punk Never Dies*
+
+[![Green Day](https://img.shields.io/badge/Green_Day-3F6212?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Green%20Day)
+[![The Offspring](https://img.shields.io/badge/The_Offspring-3F6212?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/The%20Offspring)
+[![Treaks](https://img.shields.io/badge/Treaks-3F6212?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Treaks)
+
+### 🌑 The Dark Brotherhood
+*Heavy Sounds & Dark Souls*
+
+[![Linkin Park](https://img.shields.io/badge/Linkin_Park-171717?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Linkin%20Park)
+[![Sleep Token](https://img.shields.io/badge/Sleep_Token-171717?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Sleep%20Token)
+[![President](https://img.shields.io/badge/PRESIDENT-171717?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/President)
+[![Damocles](https://img.shields.io/badge/Damocles-171717?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Damocles)
+
+### 🐺 The Wanderers
+*Indie Adventures*
+
+[![The Killers](https://img.shields.io/badge/The_Killers-92400E?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/The%20Killers)
+[![Franz Ferdinand](https://img.shields.io/badge/Franz_Ferdinand-92400E?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Franz%20Ferdinand)
+
+### 🔮 The Mages
+*Electronic Alchemy*
+
+[![Daft Punk](https://img.shields.io/badge/Daft_Punk-4338CA?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Daft%20Punk)
+[![Petit Biscuit](https://img.shields.io/badge/Petit_Biscuit-4338CA?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Petit%20Biscuit)
+
+### 💀 The Chaos Guild
+*Controlled Madness*
+
+[![Stupeflip](https://img.shields.io/badge/Stupeflip-7E22CE?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/search/Stupeflip)
+
+---
+
+*Born to rock. Trained to code.*
+
+**Music is my mana. Code is my weapon.**
+
+</div>
 
 ---
 
